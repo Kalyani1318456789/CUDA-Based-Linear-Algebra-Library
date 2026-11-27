@@ -1,0 +1,98 @@
+Generating SQLite file reports/transpose.sqlite from reports/transpose.nsys-rep
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/nvtx_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain NV Tools Extension (NVTX) data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/osrt_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain OS Runtime trace data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)      Med (ns)    Min (ns)    Max (ns)    StdDev (ns)                Name             
+ --------  ---------------  ---------  ------------  ------------  ---------  -----------  ------------  ------------------------------
+     64.7      211,990,856         20  10,599,542.8     112,799.5      4,861  210,107,550  46,959,439.6  cudaMalloc                    
+     17.4       57,138,167          4  14,284,541.8  13,539,153.0  8,336,534   21,723,327   5,581,413.6  cudaEventSynchronize          
+     13.9       45,552,350         18   2,530,686.1      27,385.0     21,164   30,190,280   7,741,793.0  cudaMemcpy                    
+      1.8        6,047,649         20     302,382.5      96,353.0      7,557    2,299,812     675,327.3  cudaFree                      
+      1.8        5,816,228         12     484,685.7       7,196.5      5,812    2,191,827     764,163.9  cudaDeviceSynchronize         
+      0.2          788,166         52      15,157.0       6,886.0      5,322      137,650      21,064.5  cudaLaunchKernel              
+      0.0           98,613          1      98,613.0      98,613.0     98,613       98,613           0.0  cuLibraryLoadData             
+      0.0           63,869          8       7,983.6       6,381.5      3,470       19,177       5,489.6  cudaEventRecord               
+      0.0           58,157          8       7,269.6       3,306.0      1,134       28,156       9,472.7  cudaEventCreate               
+      0.0           14,953         52         287.6         195.0        158          842         168.8  cuKernelGetName               
+      0.0            3,521          4         880.3         831.5        816        1,042         108.4  cuLibraryGetKernel            
+      0.0              973          1         973.0         973.0        973          973           0.0  cuModuleGetLoadingMode        
+      0.0              493          1         493.0         493.0        493          493           0.0  cudaGetDeviceProperties_v12000
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances   Avg (ns)     Med (ns)    Min (ns)  Max (ns)   StdDev (ns)                                Name                              
+ --------  ---------------  ---------  -----------  -----------  --------  ---------  -----------  ----------------------------------------------------------------
+     38.0       23,976,642         13  1,844,357.1  2,178,255.0     3,232  2,184,815    817,093.3  void transpose_naive_kernel<double>(const T1 *, T1 *, int, int) 
+     25.3       15,944,834         13  1,226,525.7  1,447,540.0     3,168  1,453,876    542,952.2  void transpose_shared_kernel<double>(const T1 *, T1 *, int, int)
+     22.1       13,951,506         13  1,073,192.8  1,268,182.0     3,296  1,271,222    474,805.9  void transpose_naive_kernel<float>(const T1 *, T1 *, int, int)  
+     14.6        9,224,279         13    709,559.9    838,073.0     2,976    839,802    313,565.1  void transpose_shared_kernel<float>(const T1 *, T1 *, int, int) 
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_mem_time_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Time) (cuda_gpu_mem_time_sum):
+
+ Time (%)  Total Time (ns)  Count   Avg (ns)    Med (ns)  Min (ns)   Max (ns)   StdDev (ns)            Operation          
+ --------  ---------------  -----  -----------  --------  --------  ----------  ------------  ----------------------------
+     99.9       44,709,984     10  4,470,998.4   4,800.0     2,624  29,967,412  10,080,278.4  [CUDA memcpy Host-to-Device]
+      0.1           25,984      8      3,248.0   3,248.0     2,688       3,968         522.2  [CUDA memcpy Device-to-Host]
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_mem_size_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Size) (cuda_gpu_mem_size_sum):
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+    201.500     10    20.150     0.025     0.013   134.218       45.286  [CUDA memcpy Host-to-Device]
+      0.174      8     0.022     0.021     0.013     0.033        0.008  [CUDA memcpy Device-to-Host]
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/openmp_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain OpenMP event data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/opengl_khr_range_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain KHR Extension (KHR_DEBUG) data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/opengl_khr_gpu_range_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain GPU KHR Extension (KHR_DEBUG) data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/vulkan_marker_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain Vulkan Debug Extension (Vulkan Debug Util) data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/vulkan_gpu_marker_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain GPU Vulkan Debug Extension (GPU Vulkan Debug markers) data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/dx11_pix_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain DX11 CPU debug markers.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/dx12_gpu_marker_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain DX12 GPU debug markers.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/dx12_pix_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain DX12 CPU debug markers.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/wddm_queue_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain WDDM context data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/um_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/um_total_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/um_cpu_page_faults_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/openacc_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain OpenACC event data.
+
+Processing [reports/transpose.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/syscall_sum.py]... 
+SKIPPED: reports/transpose.sqlite does not contain syscall data.
+

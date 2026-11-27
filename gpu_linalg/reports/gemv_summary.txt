@@ -1,0 +1,96 @@
+Generating SQLite file reports/gemv.sqlite from reports/gemv.nsys-rep
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/nvtx_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain NV Tools Extension (NVTX) data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/osrt_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain OS Runtime trace data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)      Med (ns)     Min (ns)    Max (ns)    StdDev (ns)                Name             
+ --------  ---------------  ---------  ------------  ------------  ----------  -----------  ------------  ------------------------------
+     71.4      206,774,394         18  11,487,466.3      50,204.5       4,911  205,398,520  48,393,920.1  cudaMalloc                    
+     16.6       47,948,320         16   2,996,770.0      57,791.0      10,076   31,031,250   8,360,090.6  cudaMemcpy                    
+      9.5       27,579,953          2  13,789,976.5  13,789,976.5  13,199,282   14,380,671     835,368.2  cudaEventSynchronize          
+      1.2        3,473,496         18     192,972.0      45,932.0       4,905    1,083,047     337,426.0  cudaFree                      
+      1.1        3,065,168          6     510,861.3     117,813.5      11,681    1,471,043     692,831.4  cudaDeviceSynchronize         
+      0.2          463,037         26      17,809.1       7,006.5       5,975      130,259      26,007.8  cudaLaunchKernel              
+      0.0           66,250          1      66,250.0      66,250.0      66,250       66,250           0.0  cuLibraryLoadData             
+      0.0           38,605          4       9,651.3       6,092.0       1,267       25,154      11,266.0  cudaEventCreate               
+      0.0           35,950          4       8,987.5       8,979.0       4,954       13,038       4,609.9  cudaEventRecord               
+      0.0            8,693         26         334.3         223.0         190          944         215.1  cuKernelGetName               
+      0.0            1,718          2         859.0         859.0         740          978         168.3  cuLibraryGetKernel            
+      0.0            1,013          1       1,013.0       1,013.0       1,013        1,013           0.0  cuModuleGetLoadingMode        
+      0.0              464          1         464.0         464.0         464          464           0.0  cudaGetDeviceProperties_v12000
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances   Avg (ns)     Med (ns)    Min (ns)  Max (ns)   StdDev (ns)                                Name                              
+ --------  ---------------  ---------  -----------  -----------  --------  ---------  -----------  ----------------------------------------------------------------
+     52.2       16,023,231         13  1,232,556.2  1,442,133.0    13,183  1,449,684    515,598.8  void gemv_kernel<double>(const T1 *, const T1 *, T1 *, int, int)
+     47.8       14,692,267         13  1,130,174.4  1,325,558.0     9,888  1,329,045    477,356.1  void gemv_kernel<float>(const T1 *, const T1 *, T1 *, int, int) 
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_mem_time_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Time) (cuda_gpu_mem_time_sum):
+
+ Time (%)  Total Time (ns)  Count   Avg (ns)    Med (ns)  Min (ns)   Max (ns)   StdDev (ns)           Operation          
+ --------  ---------------  -----  -----------  --------  --------  ----------  -----------  ----------------------------
+    100.0       46,662,124     12  3,888,510.3   5,216.0       672  30,792,715  9,482,801.0  [CUDA memcpy Host-to-Device]
+      0.0            8,608      4      2,152.0   2,160.0     1,952       2,336        161.9  [CUDA memcpy Device-to-Host]
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/cuda_gpu_mem_size_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Size) (cuda_gpu_mem_size_sum):
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+    207.475     12    17.290     0.032     0.000   134.218       41.507  [CUDA memcpy Host-to-Device]
+      0.013      4     0.003     0.002     0.000     0.008        0.004  [CUDA memcpy Device-to-Host]
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/openmp_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain OpenMP event data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/opengl_khr_range_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain KHR Extension (KHR_DEBUG) data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/opengl_khr_gpu_range_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain GPU KHR Extension (KHR_DEBUG) data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/vulkan_marker_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain Vulkan Debug Extension (Vulkan Debug Util) data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/vulkan_gpu_marker_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain GPU Vulkan Debug Extension (GPU Vulkan Debug markers) data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/dx11_pix_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain DX11 CPU debug markers.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/dx12_gpu_marker_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain DX12 GPU debug markers.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/dx12_pix_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain DX12 CPU debug markers.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/wddm_queue_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain WDDM context data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/um_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/um_total_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/um_cpu_page_faults_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/openacc_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain OpenACC event data.
+
+Processing [reports/gemv.sqlite] with [/opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/reports/syscall_sum.py]... 
+SKIPPED: reports/gemv.sqlite does not contain syscall data.
+

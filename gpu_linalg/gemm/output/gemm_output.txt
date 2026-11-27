@@ -1,0 +1,16 @@
+GPU: Tesla T4
+
+== Tests ==
+[PASS] gemm_naive   fp32  64x 64x 64  max_err=1.91e-06
+[PASS] gemm_naive   fp32  37x 53x 29  max_err=9.54e-07
+[PASS] gemm_tiled   fp32  64x 64x 64  max_err=1.43e-06
+[PASS] gemm_tiled   fp32  37x 53x 29  max_err=9.54e-07
+[PASS] gemm_naive   fp64  64x 64x 64  max_err=2.66e-15
+[PASS] gemm_naive   fp64  37x 53x 29  max_err=1.78e-15
+[PASS] gemm_tiled   fp64  64x 64x 64  max_err=3.55e-15
+[PASS] gemm_tiled   fp64  37x 53x 29  max_err=1.78e-15
+All tests passed
+
+== Timing ==
+fp32 1024x1024 | CPU   3630.80 ms | naive    9.188 ms ( 395.2x) | tiled    5.794 ms ( 626.6x)
+fp64 1024x1024 | CPU   3560.13 ms | naive   20.816 ms ( 171.0x) | tiled   10.321 ms ( 344.9x)

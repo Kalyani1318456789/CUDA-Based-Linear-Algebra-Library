@@ -1,0 +1,4 @@
+gemm/gemm
+gemv/gemv
+transpose/transpose
+*.o

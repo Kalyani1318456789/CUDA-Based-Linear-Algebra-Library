@@ -1,0 +1,12 @@
+GPU: Tesla T4
+
+== Tests ==
+[PASS] gemv fp32  100x77    max_err=9.54e-07
+[PASS] gemv fp32 1000x500   max_err=5.72e-06
+[PASS] gemv fp64  100x77    max_err=1.78e-15
+[PASS] gemv fp64 1000x500   max_err=1.07e-14
+All tests passed
+
+== Timing ==
+fp32 4096x4096 | CPU   25.316 ms | GPU   0.7340 ms | speedup   34.5x
+fp64 4096x4096 | CPU   26.944 ms | GPU   0.8750 ms | speedup   30.8x

@@ -1,0 +1,16 @@
+GPU: Tesla T4
+
+== Tests ==
+[PASS] transpose_naive    fp32  64x64   mismatches=0
+[PASS] transpose_naive    fp32  45x70   mismatches=0
+[PASS] transpose_shared   fp32  64x64   mismatches=0
+[PASS] transpose_shared   fp32  45x70   mismatches=0
+[PASS] transpose_naive    fp64  64x64   mismatches=0
+[PASS] transpose_naive    fp64  45x70   mismatches=0
+[PASS] transpose_shared   fp64  64x64   mismatches=0
+[PASS] transpose_shared   fp64  45x70   mismatches=0
+All tests passed
+
+== Timing ==
+fp32 4096x4096 | CPU  225.416 ms | naive   1.1971 ms ( 188.3x) | shared   0.8411 ms ( 268.0x)
+fp64 4096x4096 | CPU  249.394 ms | naive   2.0595 ms ( 121.1x) | shared   1.4129 ms ( 176.5x)
