@@ -18,24 +18,20 @@ There is a separate source file and README for each operation.
 gpu_linalg/
 ├── gemm/
 │   ├── gemm.cu
-│   ├── README.md
 │   ├── output/
 │   └── reports/
 ├── gemv/
 │   ├── gemv.cu
-│   ├── README.md
 │   ├── output/
 │   └── reports/
 ├── transpose/
 │   ├── transpose.cu
-│   ├── README.md
 │   ├── output/
 │   └── reports/
 ├── reports/
 ├── Makefile
 ├── run_gpu.sh
-├── profile_gpu.sh
-└── README.md
+└──profile_gpu.sh
 ```
 
 The `output` directories contain the program outputs. The `reports` directories contain the Nsight Systems profiling reports and their summaries.
