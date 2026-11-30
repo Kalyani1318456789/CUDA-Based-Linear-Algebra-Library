@@ -69,7 +69,12 @@ nvidia-smi
 
 ## Building
 
-From the project root, run:
+First, go to the gpu_linalg directory from the repository root:
+
+```bash
+cd gpu_linalg
+```
+Clean any previously compiled files and build the project:
 
 ```bash
 make clean
